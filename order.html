@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Order Beef | McCann Red Angus Beef</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Text:ital@0;1&family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand-lockup">
+      <p class="eyebrow">Raised with care. Finished for flavor.</p>
+      <a class="brand" href="index.html">McCann Red Angus Beef</a>
+    </div>
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="ranches.html">Our Ranches</a>
+      <a class="active" href="order.html">Order Beef</a>
+    </nav>
+  </header>
+
+  <main class="page-shell">
+    <section class="page-intro">
+      <p class="section-tag">Order Beef</p>
+      <h1>Create your beef order request.</h1>
+      <p class="lead">
+        Choose hamburger by the pound, reserve a quarter beef, and send us your preferred contact details for follow-up.
+      </p>
+    </section>
+
+    <section class="order-layout">
+      <form class="order-form" id="order-form">
+        <label>
+          Full Name
+          <input type="text" name="customerName" placeholder="Your name" required>
+        </label>
+
+        <label>
+          Email Address
+          <input type="email" name="customerEmail" placeholder="you@example.com" required>
+        </label>
+
+        <label>
+          Phone Number
+          <input type="tel" name="customerPhone" placeholder="(555) 555-5555" required>
+        </label>
+
+        <div class="product-grid">
+          <label>
+            Hamburger Pounds
+            <input type="number" id="hamburger-lbs" name="hamburgerPounds" min="0" value="10">
+          </label>
+
+          <label>
+            Quarter Beefs
+            <input type="number" id="quarter-count" name="quarterBeefs" min="0" value="0">
+          </label>
+        </div>
+
+        <label>
+          Notes
+          <textarea name="notes" rows="5" placeholder="Preferred pickup timing, freezer questions, or anything else."></textarea>
+        </label>
+
+        <button class="button" type="submit">Submit Order Request</button>
+      </form>
+
+      <aside class="order-summary">
+        <p class="section-tag">Estimate</p>
+        <h2>Your order summary</h2>
+        <div class="summary-line">
+          <span>Hamburger</span>
+          <strong id="hamburger-total">$90.00</strong>
+        </div>
+        <div class="summary-line">
+          <span>Quarter Beef</span>
+          <strong id="quarter-total">$0.00</strong>
+        </div>
+        <div class="summary-line total-line">
+          <span>Estimated Total</span>
+          <strong id="grand-total">$90.00</strong>
+        </div>
+        <p class="card-note">
+          Estimates are based on listed prices and finalized during order confirmation.
+        </p>
+        <div class="submission-card" id="submission-card" hidden>
+          <p class="section-tag">Request Sent</p>
+          <p id="submission-message"></p>
+        </div>
+      </aside>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
